@@ -1,0 +1,140 @@
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: #f4f1e8;
+    color: #1a1a1a;
+  }
+  
+  /* Header */
+  .header {
+    text-align: center;
+    padding: 40px 0;
+  }
+  
+  .header h1 {
+    font-weight: 300;
+    letter-spacing: 3px;
+  }
+  
+  nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #1a1a1a;
+    opacity: 0.6;
+  }
+  
+  nav a:hover {
+    opacity: 1;
+  }
+  
+  /* HERO */
+  .hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 85vh;
+    cursor: pointer;
+    overflow: hidden;
+  }
+  
+  .hero img {
+    max-width: 88%;
+    max-height: 78vh;
+    object-fit: contain;
+    transition: opacity 1.2s ease, transform 8s ease;
+  }
+  
+  /* Cinemático */
+  .fade {
+    opacity: 0;
+    transform: scale(1.03);
+  }
+  
+  .fade.show {
+    opacity: 1;
+    transform: scale(1);
+  }
+  
+  .kenburns {
+    animation: kenburns 10s ease-out forwards;
+  }
+  
+  @keyframes kenburns {
+    from { transform: scale(1.03); }
+    to { transform: scale(1); }
+  }
+  
+  /* Texto */
+  .intro {
+    max-width: 600px;
+    margin: 60px auto;
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.8;
+    opacity: 0.8;
+  }
+  
+  /* Galería */
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 25px;
+    padding: 50px;
+  }
+  
+  .gallery img {
+    width: 100%;
+    cursor: pointer;
+  }
+  
+  /* Modal */
+  .modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: #000;
+  }
+  
+  .modal-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+  }
+  
+  .modal img {
+    max-width: 90vw;
+    max-height: 85vh;
+    object-fit: contain;
+  }
+  
+  /* Controles */
+  .close-btn {
+    position: absolute;
+    top: 30px;
+    right: 40px;
+    color: white;
+    cursor: pointer;
+  }
+  
+  .modal-arrow {
+    position: absolute;
+    top: 50%;
+    color: white;
+    cursor: pointer;
+  }
+  
+  .modal-prev { left: 40px; }
+  .modal-next { right: 40px; }
+  
+  .photo-info {
+    position: absolute;
+    bottom: 40px;
+    left: 40px;
+    color: white;
+  }
+  
+  /* Contacto */
+  .contact {
+    text-align: center;
+  }

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fotografía</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="header">
+  <h1>Fotografía</h1>
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="estudio.html">Claroscuro</a>
+    <a href="contacto.html">Contacto</a>
+  </nav>
+</header>
+
+<main class="gallery" id="fotografia-gallery"></main>
+
+<div class="modal" id="modal">
+  <div class="modal-container">
+
+    <div class="close-btn" onclick="closeModal()">✕</div>
+
+    <div class="modal-arrow modal-prev" onclick="prevModal()">‹</div>
+    <div class="modal-arrow modal-next" onclick="nextModal()">›</div>
+
+    <img id="modal-img">
+
+    <div class="photo-info">
+      ISO 200 | f/1.8 | 1/250s <br>
+      50mm | Concepto personal
+    </div>
+
+  </div>
+</div>
+
+<script src="java.js"></script>
+</body>
+</html>
